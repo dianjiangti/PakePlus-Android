@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 这一句很重要，让网页在手机上看起来像APP，不会缩得很小 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>微信小游戏严父</title>
+    <style>
+        /* 1. 全局设置：去掉默认边距，设置深色背景 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* 页面主背景色：接近纯黑，带一点点蓝灰 */
+            background-color: #12141c; 
+            /* 让内容居中 */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh; /* 撑满整个屏幕高度 */
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        /* 2. 菜单容器：控制卡片的整体宽度 */
+        .menu-container {
+            width: 100%;
+            max-width: 400px; /* 在电脑上也不会太宽，在手机上刚刚好 */
+            display: flex;
+            flex-direction: column;
+            gap: 25px; /* 卡片之间的垂直间距 */
+        }
+
+        /* 3. 按钮卡片样式 */
+        .game-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* 卡片背景色：深蓝色，和你的图很像 */
+            background-color: #1a1f35; 
+            /* 字体颜色：你画的字是淡蓝色的，这里用冷白色/淡蓝色 */
+            color: #8bdaff; 
+            text-decoration: none; /* 去掉链接默认的下划线 */
+            font-size: 32px; /* 字体大小 */
+            font-weight: bold;
+            letter-spacing: 2px; /* 字间距稍微拉开一点 */
+            height: 120px; /* 卡片的高度 */
+            border-radius: 8px; /* 卡片边角稍微圆润一点点，如果你喜欢纯直角可以改成 0 */
+            transition: background-color 0.2s; /* 点击时的颜色渐变效果 */
+        }
+
+        /* 4. 点击（或手指按下）时的反馈效果 */
+        .game-btn:active {
+            background-color: #252d4a; /* 按下去时背景变亮一点 */
+            transform: scale(0.98); /* 微微缩小，增强手感 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <!-- href="game1.html" 就是点击后跳转的文件名 -->
+        <a href="2048-master/game2048.html" class="game-btn">2048</a >
+        
+        <a href="Othello-gh-pages/gameothello.html" class="game-btn">黑白棋</a >
+        
+        <a href="tetris-main/gametetris.html" class="game-btn">俄罗斯方块</a >
+    </div>
+
+</body>
+</html>
